@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shwe Mingalar Japan Cosmetics | Mandalay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --red: #d32f2f;
+    --gold: #c9a44c;
+    --white: #ffffff;
+    --dark: #222;
+    --light: #f9f9f9;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+}
+
+/* HEADER */
+header {
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--red);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--red);
+}
+
+.search-box input {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1600180758895-1d7d21f39ed6?auto=format&fit=crop&w=1500&q=80") center/cover;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--gold);
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+.hero button {
+    padding: 12px 30px;
+    border: none;
+    background: var(--red);
+    color: white;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #b71c1c;
+}
+
+/* PRODUCTS */
+.section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.section h2 {
+    text-align: center;
+    color: var(--gold);
+    margin-bottom: 30px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.05);
+    overflow: hidden;
+    text-align: center;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.price {
+    color: var(--red);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.card button {
+    margin-bottom: 15px;
+    background: var(--gold);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ABOUT */
+.about {
+    background: var(--white);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.social a {
+    color: var(--gold);
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* MOBILE */
+@media(max-width: 768px){
+    .hero h1 { font-size: 2rem; }
+    nav { width: 100%; text-align: center; margin-top: 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="navbar">
+    <div class="logo">Shwe <span>Mingalar</span></div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Skincare</a>
+        <a href="#">Makeup</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="search-box">
+        <input type="text" placeholder="Search products...">
+    </div>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+    <h1>Authentic Japan Quality in Mandalay</h1>
+    <p>Premium Japanese Skincare & Cosmetics Direct from Japan</p>
+    <button>Shop Now</button>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section">
+<h2>Best Sellers</h2>
+<div class="products">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1585238342028-4bbc0aafcd14?auto=format&fit=crop&w=500&q=80">
+        <h3>Shiseido Lotion</h3>
+        <p class="price">45,000 MMK</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=80">
+        <h3>Hada Labo Serum</h3>
+        <p class="price">32,000 MMK</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?auto=format&fit=crop&w=500&q=80">
+        <h3>Senka Face Wash</h3>
+        <p class="price">18,000 MMK</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1571781348782-95c4a191640e?auto=format&fit=crop&w=500&q=80">
+        <h3>Anessa Sunscreen</h3>
+        <p class="price">52,000 MMK</p>
+        <button>Add to Cart</button>
+    </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+<h2>About Shwe Mingalar</h2>
+<p>
+We import 100% genuine Japanese cosmetics directly from Japan to Mandalay.
+Our mission is to provide Myanmar customers with safe, high-quality beauty products trusted in Japan.
+</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>📍86 street 16 and 17 between, Mandalay, Myanmar</p>
+<p>📞 09-450041010</p>
+<div class="social">
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">TikTok</a>
+</div>
+<p style="margin-top:15px;">© 2025 Shwe Mingalar Japan Cosmetics</p>
+</footer>
+
+</body>
+</html>
